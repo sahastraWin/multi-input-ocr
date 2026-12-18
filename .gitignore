@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Images, runs, plots and logs
+/var/
+
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,50 @@
+# Everyday words for each language. One word in five is never used for training, so that the test
+# texts consist of words the model has not seen.
+en: >-
+  water house garden window summer winter market bridge street mountain river forest island village kitchen
+  table chair paper pencil letter number picture mirror candle bottle basket blanket pillow hammer ladder
+  engine wheel driver ticket station platform journey passenger luggage airport harbour sailor captain
+  doctor nurse teacher student lawyer farmer baker butcher painter writer singer dancer builder
+  bread butter cheese apple orange lemon cherry pepper onion potato carrot mushroom honey sugar coffee
+  yellow purple silver golden bright heavy gentle narrow hollow quiet early sudden simple clever honest
+  carry listen follow answer gather borrow deliver discover remember forget believe travel finish begin
+  morning evening yesterday tomorrow always never often usually together without between through
+  weather thunder shadow sunlight season autumn spring valley desert ocean meadow
+  company payment receipt delivery warehouse office manager customer product quality service account
+  history science museum library theatre concert orchestra
+es: >-
+  agua casa jardín ventana verano invierno mercado puente calle montaña río bosque isla pueblo cocina
+  mesa silla papel lápiz carta número espejo botella cesta manta almohada martillo escalera
+  coche rueda conductor billete estación viaje pasajero equipaje aeropuerto puerto marinero capitán
+  médico enfermera maestro estudiante abogado granjero panadero pintor escritor cantante bailarín
+  pan mantequilla queso manzana naranja limón cereza pimienta cebolla patata zanahoria champiñón miel azúcar café
+  amarillo morado plateado dorado brillante pesado suave estrecho tranquilo temprano sencillo
+  llevar escuchar seguir responder recoger entregar descubrir recordar olvidar creer viajar terminar empezar
+  mañana tarde ayer siempre nunca juntos entre también después todavía
+  tiempo trueno sombra estación otoño primavera valle desierto océano pradera
+  empresa pago recibo entrega almacén oficina gerente cliente producto calidad servicio cuenta
+  historia ciencia museo biblioteca teatro concierto orquesta niño señor español pequeño corazón
+fr: >-
+  eau maison jardin fenêtre été hiver marché pont rue montagne rivière forêt île village cuisine
+  table chaise papier crayon lettre nombre miroir bougie bouteille panier couverture oreiller marteau échelle
+  voiture roue conducteur billet gare quai voyage passager bagage aéroport port marin capitaine
+  médecin infirmière professeur étudiant avocat fermier boulanger boucher peintre écrivain chanteur danseur
+  pain beurre fromage pomme orange citron cerise poivre oignon carotte champignon miel sucre café
+  jaune violet argenté doré brillant lourd doux étroit calme soudain simple honnête
+  porter écouter suivre répondre cueillir emprunter livrer découvrir rappeler oublier croire voyager finir commencer
+  matin soir hier demain toujours jamais souvent ensemble sans entre
+  météo tonnerre ombre soleil saison automne printemps vallée désert océan prairie
+  entreprise paiement reçu livraison entrepôt bureau gérant client produit qualité service compte
+  histoire science musée bibliothèque théâtre concert orchestre garçon français leçon cœur sœur
+de: >-
+  Wasser Haus Garten Fenster Sommer Winter Markt Brücke Straße Berg Fluss Wald Insel Dorf Küche
+  Tisch Stuhl Papier Bleistift Brief Nummer Spiegel Kerze Flasche Korb Decke Kissen Hammer Leiter
+  Motor Rad Fahrer Fahrkarte Bahnhof Bahnsteig Reise Fahrgast Gepäck Flughafen Hafen Matrose Kapitän
+  Arzt Pfleger Lehrer Schüler Anwalt Bauer Bäcker Metzger Maler Sänger Tänzer
+  Brot Butter Käse Apfel Orange Zitrone Kirsche Pfeffer Zwiebel Kartoffel Möhre Pilz Honig Zucker Kaffee
+  gelb lila silbern golden hell schwer sanft schmal ruhig früh plötzlich einfach klug ehrlich
+  tragen hören folgen antworten sammeln liefern entdecken erinnern vergessen glauben reisen beginnen
+  Morgen Abend gestern immer niemals oft zusammen ohne zwischen durch
+  Wetter Donner Schatten Sonne Jahreszeit Herbst Frühling Tal Wüste Ozean Wiese
+  Firma Zahlung Quittung Lieferung Lager Büro Leiter Kunde Produkt Qualität Dienst Konto
+  Geschichte Wissenschaft Museum Bücherei Theater Konzert Orchester Mädchen Größe Grüße weiß schön

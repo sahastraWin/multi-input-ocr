@@ -1,0 +1,8 @@
+**
+!requirements.txt
+!main.py
+!src
+!assets
+!experiments
+!benchmarks
+**/__pycache__

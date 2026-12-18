@@ -1,0 +1,4 @@
+name: Concatenation
+fusion: concat
+loss: fixed
+epochs: 12

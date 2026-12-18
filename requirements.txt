@@ -1,0 +1,14 @@
+# The CPU build. For an NVIDIA card take the index for your CUDA version from pytorch.org.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.5,<3
+numpy>=2.0,<3
+pillow>=11,<13
+matplotlib>=3.9,<4
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+pyyaml>=6,<7
+structlog>=24.4
+typer>=0.15
+rich>=13.9
+fastapi>=0.115
+uvicorn>=0.34

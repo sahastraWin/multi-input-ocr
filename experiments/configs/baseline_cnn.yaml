@@ -1,0 +1,5 @@
+# Reads the image alone, and does nothing else.
+name: Image only
+fusion: none
+loss: ctc_only
+epochs: 12

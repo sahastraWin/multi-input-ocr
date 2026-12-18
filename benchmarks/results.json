@@ -1,0 +1,1122 @@
+{
+  "measured_at": "2026-12-18T10:33:02+00:00",
+  "machine": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel, 24 threads, no GPU",
+  "torch": "2.16.0+cpu",
+  "images": {
+    "train": 8000,
+    "val": 1000,
+    "test": 1000,
+    "new_fonts": 1000
+  },
+  "characters": 145,
+  "configs": [
+    {
+      "config": "baseline_cnn",
+      "name": "Image only",
+      "fusion": "none",
+      "loss": "ctc_only",
+      "run": "image_only-20261216-171712-8ee1",
+      "seeds": 3,
+      "parameters": 598017,
+      "seconds": {
+        "mean": 501.236458633332,
+        "std": 182.26030626037027
+      },
+      "test_true_cer": {
+        "mean": 0.03886237726948604,
+        "std": 0.002841054799754298
+      },
+      "test_true_wer": {
+        "mean": 0.1629948914431673,
+        "std": 0.009594495019997897
+      },
+      "test_true_exact": {
+        "mean": 0.7263333333333333,
+        "std": 0.015011106998930284
+      },
+      "test_unknown_cer": {
+        "mean": 0.03886237726948604,
+        "std": 0.002841054799754298
+      },
+      "test_unknown_wer": {
+        "mean": 0.1629948914431673,
+        "std": 0.009594495019997897
+      },
+      "test_unknown_exact": {
+        "mean": 0.7263333333333333,
+        "std": 0.015011106998930284
+      },
+      "test_swapped_cer": {
+        "mean": 0.03886237726948604,
+        "std": 0.002841054799754298
+      },
+      "test_swapped_wer": {
+        "mean": 0.1629948914431673,
+        "std": 0.009594495019997897
+      },
+      "test_swapped_exact": {
+        "mean": 0.7263333333333333,
+        "std": 0.015011106998930284
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.044283348266406015,
+        "std": 0.003074068659088094
+      },
+      "new_fonts_true_wer": {
+        "mean": 0.19318547090967536,
+        "std": 0.01769161774430649
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.673,
+        "std": 0.024269322199023183
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.044283348266406015,
+        "std": 0.003074068659088094
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 0.19318547090967536,
+        "std": 0.01769161774430649
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.673,
+        "std": 0.024269322199023183
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.044283348266406015,
+        "std": 0.003074068659088094
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 0.19318547090967536,
+        "std": 0.01769161774430649
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.673,
+        "std": 0.024269322199023183
+      },
+      "weight_text": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    {
+      "config": "image_multi_task",
+      "name": "Image only + tasks",
+      "fusion": "none",
+      "loss": "fixed",
+      "run": "image_only___tasks-20261218-074456-f7dc",
+      "seeds": 3,
+      "parameters": 606504,
+      "seconds": {
+        "mean": 529.8824096333333,
+        "std": 5.7528116776129625
+      },
+      "test_true_cer": {
+        "mean": 0.04385387526740168,
+        "std": 0.005069251867944502
+      },
+      "test_true_wer": {
+        "mean": 0.19045338441890167,
+        "std": 0.017722463711849202
+      },
+      "test_true_exact": {
+        "mean": 0.679,
+        "std": 0.03732291521304302
+      },
+      "test_unknown_cer": {
+        "mean": 0.04385387526740168,
+        "std": 0.005069251867944502
+      },
+      "test_unknown_wer": {
+        "mean": 0.19045338441890167,
+        "std": 0.017722463711849202
+      },
+      "test_unknown_exact": {
+        "mean": 0.679,
+        "std": 0.03732291521304302
+      },
+      "test_swapped_cer": {
+        "mean": 0.04385387526740168,
+        "std": 0.005069251867944502
+      },
+      "test_swapped_wer": {
+        "mean": 0.19045338441890167,
+        "std": 0.017722463711849202
+      },
+      "test_swapped_exact": {
+        "mean": 0.679,
+        "std": 0.03732291521304302
+      },
+      "test_quality": {
+        "mean": 0.39999999999999997,
+        "std": 0.14549226783578567
+      },
+      "test_language": {
+        "mean": 0.37466666666666665,
+        "std": 0.13208456886908984
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.05457359289728761,
+        "std": 0.00665178345955015
+      },
+      "new_fonts_true_wer": {
+        "mean": 0.2315975570556091,
+        "std": 0.023622563551895636
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.603,
+        "std": 0.04714870093650512
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.05457359289728761,
+        "std": 0.00665178345955015
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 0.2315975570556091,
+        "std": 0.023622563551895636
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.603,
+        "std": 0.04714870093650512
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.05457359289728761,
+        "std": 0.00665178345955015
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 0.2315975570556091,
+        "std": 0.023622563551895636
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.603,
+        "std": 0.04714870093650512
+      },
+      "new_fonts_quality": {
+        "mean": 0.4186666666666667,
+        "std": 0.14145081595145828
+      },
+      "new_fonts_language": {
+        "mean": 0.41500000000000004,
+        "std": 0.14467895493125463
+      },
+      "weight_text": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "weight_quality": {
+        "mean": 0.30000001192092896,
+        "std": 0.0
+      },
+      "weight_language": {
+        "mean": 0.20000000298023224,
+        "std": 0.0
+      }
+    },
+    {
+      "config": "concat",
+      "name": "Concatenation",
+      "fusion": "concat",
+      "loss": "fixed",
+      "run": "concatenation-20261218-081250-32e0",
+      "seeds": 3,
+      "parameters": 634280,
+      "seconds": {
+        "mean": 584.1076984666669,
+        "std": 89.75302478033157
+      },
+      "test_true_cer": {
+        "mean": 0.04610279194778125,
+        "std": 0.004506771315541674
+      },
+      "test_true_wer": {
+        "mean": 0.18981481481481483,
+        "std": 0.021558818188201483
+      },
+      "test_true_exact": {
+        "mean": 0.693,
+        "std": 0.02899999999999997
+      },
+      "test_unknown_cer": {
+        "mean": 0.04629477264000877,
+        "std": 0.004837838815494953
+      },
+      "test_unknown_wer": {
+        "mean": 0.1922094508301405,
+        "std": 0.02348371734112503
+      },
+      "test_unknown_exact": {
+        "mean": 0.6886666666666666,
+        "std": 0.0336055550963428
+      },
+      "test_swapped_cer": {
+        "mean": 0.04665130821128846,
+        "std": 0.0042346912069961395
+      },
+      "test_swapped_wer": {
+        "mean": 0.19268837803320563,
+        "std": 0.02186518179870459
+      },
+      "test_swapped_exact": {
+        "mean": 0.6886666666666666,
+        "std": 0.030501366089625094
+      },
+      "test_quality": {
+        "mean": 0.6666666666666667,
+        "std": 0.0160416125540213
+      },
+      "test_language": {
+        "mean": 0.537,
+        "std": 0.24063873337432606
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.05555103038201515,
+        "std": 0.003927527393089905
+      },
+      "new_fonts_true_wer": {
+        "mean": 0.22838315654130506,
+        "std": 0.0116152886307648
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.6116666666666667,
+        "std": 0.02112660250332112
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.055632483505742444,
+        "std": 0.004081606195770156
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 0.22741883638701382,
+        "std": 0.012210491747491206
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.612,
+        "std": 0.022869193252058564
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.055415275175803,
+        "std": 0.003662070603586623
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 0.2270973963355834,
+        "std": 0.01297360081685025
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.614,
+        "std": 0.02357965224510321
+      },
+      "new_fonts_quality": {
+        "mean": 0.6796666666666666,
+        "std": 0.013868429375143097
+      },
+      "new_fonts_language": {
+        "mean": 0.5643333333333334,
+        "std": 0.22753974011880504
+      },
+      "weight_text": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "weight_quality": {
+        "mean": 0.30000001192092896,
+        "std": 0.0
+      },
+      "weight_language": {
+        "mean": 0.20000000298023224,
+        "std": 0.0
+      }
+    },
+    {
+      "config": "multi_input",
+      "name": "FiLM",
+      "fusion": "film",
+      "loss": "fixed",
+      "run": "film-20261218-083833-cb14",
+      "seeds": 3,
+      "parameters": 626216,
+      "seconds": {
+        "mean": 502.13071273333327,
+        "std": 143.08862488163666
+      },
+      "test_true_cer": {
+        "mean": 0.03853326751138171,
+        "std": 0.0006064764518538732
+      },
+      "test_true_wer": {
+        "mean": 0.15980204342273308,
+        "std": 0.002926293547225961
+      },
+      "test_true_exact": {
+        "mean": 0.7336666666666667,
+        "std": 0.004725815626252613
+      },
+      "test_unknown_cer": {
+        "mean": 0.03864297076408316,
+        "std": 0.0006175377241620141
+      },
+      "test_unknown_wer": {
+        "mean": 0.1601213282247765,
+        "std": 0.0009969664748400947
+      },
+      "test_unknown_exact": {
+        "mean": 0.7323333333333333,
+        "std": 0.0015275252316519481
+      },
+      "test_swapped_cer": {
+        "mean": 0.038670396577258515,
+        "std": 0.0004275261167275514
+      },
+      "test_swapped_wer": {
+        "mean": 0.16123882503192846,
+        "std": 0.001813189127011581
+      },
+      "test_swapped_exact": {
+        "mean": 0.7323333333333333,
+        "std": 0.0005773502691896262
+      },
+      "test_quality": {
+        "mean": 0.6673333333333333,
+        "std": 0.013503086067019408
+      },
+      "test_language": {
+        "mean": 0.449,
+        "std": 0.13539940915676107
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.04469061388504249,
+        "std": 0.0022489520664525893
+      },
+      "new_fonts_true_wer": {
+        "mean": 0.1914175506268081,
+        "std": 0.007966591919893103
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.675,
+        "std": 0.01946792233393176
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.04507072846243653,
+        "std": 0.002524170843556017
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 0.1918997107039537,
+        "std": 0.008024742997634166
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.6723333333333333,
+        "std": 0.01817507450695413
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.04534223887486085,
+        "std": 0.0028325706835535206
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 0.19222115075538412,
+        "std": 0.008425163884333753
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.673,
+        "std": 0.018330302779823327
+      },
+      "new_fonts_quality": {
+        "mean": 0.6633333333333333,
+        "std": 0.03250128202599602
+      },
+      "new_fonts_language": {
+        "mean": 0.495,
+        "std": 0.12503199590504827
+      },
+      "weight_text": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "weight_quality": {
+        "mean": 0.30000001192092896,
+        "std": 0.0
+      },
+      "weight_language": {
+        "mean": 0.20000000298023224,
+        "std": 0.0
+      }
+    },
+    {
+      "config": "cross_attention",
+      "name": "Cross-attention",
+      "fusion": "cross_attention",
+      "loss": "fixed",
+      "run": "cross_attention-20261218-090916-18d8",
+      "seeds": 3,
+      "parameters": 683944,
+      "seconds": {
+        "mean": 555.3541751666666,
+        "std": 107.43218677699558
+      },
+      "test_true_cer": {
+        "mean": 0.048653392573089795,
+        "std": 0.003502674713599185
+      },
+      "test_true_wer": {
+        "mean": 0.19923371647509577,
+        "std": 0.012030514068084738
+      },
+      "test_true_exact": {
+        "mean": 0.6723333333333333,
+        "std": 0.021548395145191947
+      },
+      "test_unknown_cer": {
+        "mean": 0.04862596675991443,
+        "std": 0.003044265262465034
+      },
+      "test_unknown_wer": {
+        "mean": 0.1993933588761175,
+        "std": 0.01040863557643872
+      },
+      "test_unknown_exact": {
+        "mean": 0.672,
+        "std": 0.01967231557290596
+      },
+      "test_swapped_cer": {
+        "mean": 0.04865339257308979,
+        "std": 0.003208116838464033
+      },
+      "test_swapped_wer": {
+        "mean": 0.19859514687100893,
+        "std": 0.011427541614414618
+      },
+      "test_swapped_exact": {
+        "mean": 0.673,
+        "std": 0.021071307505705437
+      },
+      "test_quality": {
+        "mean": 0.7053333333333333,
+        "std": 0.01242309676905616
+      },
+      "test_language": {
+        "mean": 0.6866666666666666,
+        "std": 0.0572916515151495
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.05595829600065162,
+        "std": 0.006946475973986025
+      },
+      "new_fonts_true_wer": {
+        "mean": 0.2301510768241723,
+        "std": 0.02478477893872911
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.62,
+        "std": 0.03218695387886219
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.05606690016562135,
+        "std": 0.006841254278666026
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 0.2304725168756027,
+        "std": 0.025058411687919543
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.619,
+        "std": 0.03315116890850158
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.05587684287692433,
+        "std": 0.00702435795792144
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 0.2307939569270331,
+        "std": 0.024967016688050646
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.6186666666666667,
+        "std": 0.03259345537578572
+      },
+      "new_fonts_quality": {
+        "mean": 0.7113333333333333,
+        "std": 0.012013880860626745
+      },
+      "new_fonts_language": {
+        "mean": 0.7106666666666667,
+        "std": 0.040054130040900054
+      },
+      "weight_text": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "weight_quality": {
+        "mean": 0.30000001192092896,
+        "std": 0.0
+      },
+      "weight_language": {
+        "mean": 0.20000000298023224,
+        "std": 0.0
+      }
+    },
+    {
+      "config": "film_uncertainty",
+      "name": "FiLM + uncertainty",
+      "fusion": "film",
+      "loss": "uncertainty",
+      "run": "film___uncertainty-20261218-093157-a5bf",
+      "seeds": 3,
+      "parameters": 626216,
+      "seconds": {
+        "mean": 308.5740478666673,
+        "std": 0.23579127368706887
+      },
+      "test_true_cer": {
+        "mean": 0.0517799352750809,
+        "std": 0.01502241249700262
+      },
+      "test_true_wer": {
+        "mean": 0.20865261813537675,
+        "std": 0.05247768930424752
+      },
+      "test_true_exact": {
+        "mean": 0.666,
+        "std": 0.08328865468957944
+      },
+      "test_unknown_cer": {
+        "mean": 0.052493006417640285,
+        "std": 0.014896761575554213
+      },
+      "test_unknown_wer": {
+        "mean": 0.21184546615581099,
+        "std": 0.052403332448182294
+      },
+      "test_unknown_exact": {
+        "mean": 0.6623333333333333,
+        "std": 0.08120550063470662
+      },
+      "test_swapped_cer": {
+        "mean": 0.05205419340683451,
+        "std": 0.015306331345035624
+      },
+      "test_swapped_wer": {
+        "mean": 0.21168582375478925,
+        "std": 0.053682591069739674
+      },
+      "test_swapped_exact": {
+        "mean": 0.6623333333333333,
+        "std": 0.08433465084609847
+      },
+      "test_quality": {
+        "mean": 0.7303333333333333,
+        "std": 0.023028967265887854
+      },
+      "test_language": {
+        "mean": 0.704,
+        "std": 0.06383572667401852
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.060736879259319594,
+        "std": 0.01297135134640367
+      },
+      "new_fonts_true_wer": {
+        "mean": 0.24445515911282545,
+        "std": 0.04294203293772869
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.5933333333333334,
+        "std": 0.06921223398600376
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.06160571257907741,
+        "std": 0.012842844313834121
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 0.24879459980713597,
+        "std": 0.04340244220045442
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.586,
+        "std": 0.07168681887209112
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.061144144877956066,
+        "std": 0.013050898608820301
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 0.24750883960141434,
+        "std": 0.04513372029646141
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.5893333333333334,
+        "std": 0.07184242015225638
+      },
+      "new_fonts_quality": {
+        "mean": 0.7293333333333333,
+        "std": 0.01847520861406804
+      },
+      "new_fonts_language": {
+        "mean": 0.7193333333333334,
+        "std": 0.07180761333823409
+      },
+      "weight_text": {
+        "mean": 0.8305421670277914,
+        "std": 0.11126031728328939
+      },
+      "weight_quality": {
+        "mean": 0.7703028122584025,
+        "std": 0.065036426788576
+      },
+      "weight_language": {
+        "mean": 0.7205015023549398,
+        "std": 0.15667144823939713
+      }
+    },
+    {
+      "config": "multi_task",
+      "name": "Attention + uncertainty",
+      "fusion": "cross_attention",
+      "loss": "uncertainty",
+      "run": "attention___uncertainty-20261218-094726-8f65",
+      "seeds": 3,
+      "parameters": 683944,
+      "seconds": {
+        "mean": 360.1265291666671,
+        "std": 69.4822597023191
+      },
+      "test_true_cer": {
+        "mean": 0.7387417036915145,
+        "std": 0.055587793458403124
+      },
+      "test_true_wer": {
+        "mean": 0.9639208173690933,
+        "std": 0.008625123026334692
+      },
+      "test_true_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "test_unknown_cer": {
+        "mean": 0.7381383358016566,
+        "std": 0.056096100174228156
+      },
+      "test_unknown_wer": {
+        "mean": 0.9631226053639846,
+        "std": 0.00909961685823757
+      },
+      "test_unknown_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "test_swapped_cer": {
+        "mean": 0.7388239811310405,
+        "std": 0.05606628473237626
+      },
+      "test_swapped_wer": {
+        "mean": 0.9634418901660281,
+        "std": 0.009103817004714743
+      },
+      "test_swapped_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "test_quality": {
+        "mean": 0.7706666666666667,
+        "std": 0.004041451884327384
+      },
+      "test_language": {
+        "mean": 0.44233333333333336,
+        "std": 0.011150485789118498
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.73983872281502,
+        "std": 0.05399555771374134
+      },
+      "new_fonts_true_wer": {
+        "mean": 0.9667309546769528,
+        "std": 0.009299566789771445
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.7405718009285656,
+        "std": 0.0525939357160347
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 0.966891674702668,
+        "std": 0.006581676383620486
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.7408976134234748,
+        "std": 0.05361131741331956
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 0.9673738347798135,
+        "std": 0.009303732329415806
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "new_fonts_quality": {
+        "mean": 0.7713333333333333,
+        "std": 0.005507570547286107
+      },
+      "new_fonts_language": {
+        "mean": 0.45966666666666667,
+        "std": 0.020108041509140886
+      },
+      "weight_text": {
+        "mean": 0.2057072321573893,
+        "std": 0.003926643786368058
+      },
+      "weight_quality": {
+        "mean": 0.8571357925732931,
+        "std": 0.014219372612855314
+      },
+      "weight_language": {
+        "mean": 0.40517077843348187,
+        "std": 0.004003434142607624
+      }
+    },
+    {
+      "config": "film_gradnorm",
+      "name": "FiLM + GradNorm",
+      "fusion": "film",
+      "loss": "gradnorm",
+      "run": "film___gradnorm-20261218-100800-7be7",
+      "seeds": 1,
+      "parameters": 626216,
+      "seconds": {
+        "mean": 425.0026610999994,
+        "std": 0.0
+      },
+      "test_true_cer": {
+        "mean": 0.9585321704788548,
+        "std": 0.0
+      },
+      "test_true_wer": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "test_true_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "test_unknown_cer": {
+        "mean": 0.9995886128023695,
+        "std": 0.0
+      },
+      "test_unknown_wer": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "test_unknown_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "test_swapped_cer": {
+        "mean": 0.9593549448741155,
+        "std": 0.0
+      },
+      "test_swapped_wer": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "test_swapped_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "test_quality": {
+        "mean": 0.705,
+        "std": 0.0
+      },
+      "test_language": {
+        "mean": 0.309,
+        "std": 0.0
+      },
+      "new_fonts_true_cer": {
+        "mean": 0.9563411256821699,
+        "std": 0.0
+      },
+      "new_fonts_true_wer": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "new_fonts_true_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "new_fonts_unknown_cer": {
+        "mean": 0.9992669218864544,
+        "std": 0.0
+      },
+      "new_fonts_unknown_wer": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "new_fonts_unknown_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "new_fonts_swapped_cer": {
+        "mean": 0.956666938177079,
+        "std": 0.0
+      },
+      "new_fonts_swapped_wer": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "new_fonts_swapped_exact": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "new_fonts_quality": {
+        "mean": 0.725,
+        "std": 0.0
+      },
+      "new_fonts_language": {
+        "mean": 0.331,
+        "std": 0.0
+      },
+      "weight_text": {
+        "mean": 0.04061911255121231,
+        "std": 0.0
+      },
+      "weight_quality": {
+        "mean": 0.30701154470443726,
+        "std": 0.0
+      },
+      "weight_language": {
+        "mean": 2.652369499206543,
+        "std": 0.0
+      }
+    }
+  ],
+  "heads_see_metadata": {
+    "seconds": 354.8847657,
+    "test_true_cer": 0.04385387526740168,
+    "test_true_wer": 0.18342911877394635,
+    "test_true_exact": 0.708,
+    "test_unknown_cer": 0.04434753990455817,
+    "test_unknown_wer": 0.1882183908045977,
+    "test_unknown_exact": 0.694,
+    "test_swapped_cer": 0.04410070758597993,
+    "test_swapped_wer": 0.1853448275862069,
+    "test_swapped_exact": 0.702,
+    "test_quality": 0.954,
+    "test_language": 0.438,
+    "new_fonts_true_cer": 0.053759061660014665,
+    "new_fonts_true_wer": 0.21986499517839922,
+    "new_fonts_true_exact": 0.62,
+    "new_fonts_unknown_cer": 0.053759061660014665,
+    "new_fonts_unknown_wer": 0.21986499517839922,
+    "new_fonts_unknown_exact": 0.618,
+    "new_fonts_swapped_cer": 0.05343324916510548,
+    "new_fonts_swapped_wer": 0.21938283510125361,
+    "new_fonts_swapped_exact": 0.622,
+    "new_fonts_quality": 0.952,
+    "new_fonts_language": 0.484,
+    "weight_text": 1.0,
+    "weight_quality": 0.30000001192092896,
+    "weight_language": 0.20000000298023224
+  },
+  "decoding": {
+    "run": "film-20261218-083833-cb14",
+    "tuned": [
+      {
+        "weight": 0.2,
+        "bonus": 0.0,
+        "cer": 0.03351351351351351
+      },
+      {
+        "weight": 0.2,
+        "bonus": 0.5,
+        "cer": 0.03351351351351351
+      },
+      {
+        "weight": 0.2,
+        "bonus": 1.0,
+        "cer": 0.03351351351351351
+      },
+      {
+        "weight": 0.2,
+        "bonus": 1.5,
+        "cer": 0.03432432432432433
+      },
+      {
+        "weight": 0.4,
+        "bonus": 0.0,
+        "cer": 0.03783783783783784
+      },
+      {
+        "weight": 0.4,
+        "bonus": 0.5,
+        "cer": 0.036756756756756756
+      },
+      {
+        "weight": 0.4,
+        "bonus": 1.0,
+        "cer": 0.03648648648648649
+      },
+      {
+        "weight": 0.4,
+        "bonus": 1.5,
+        "cer": 0.03702702702702703
+      },
+      {
+        "weight": 0.6,
+        "bonus": 0.0,
+        "cer": 0.04108108108108108
+      },
+      {
+        "weight": 0.6,
+        "bonus": 0.5,
+        "cer": 0.04054054054054054
+      },
+      {
+        "weight": 0.6,
+        "bonus": 1.0,
+        "cer": 0.04027027027027027
+      },
+      {
+        "weight": 0.6,
+        "bonus": 1.5,
+        "cer": 0.04
+      },
+      {
+        "weight": 0.8,
+        "bonus": 0.0,
+        "cer": 0.046486486486486484
+      },
+      {
+        "weight": 0.8,
+        "bonus": 0.5,
+        "cer": 0.04594594594594595
+      },
+      {
+        "weight": 0.8,
+        "bonus": 1.0,
+        "cer": 0.046216216216216216
+      },
+      {
+        "weight": 0.8,
+        "bonus": 1.5,
+        "cer": 0.04540540540540541
+      }
+    ],
+    "best": {
+      "weight": 0.2,
+      "bonus": 0.0,
+      "cer": 0.03351351351351351
+    },
+    "rows": [
+      {
+        "split": "test",
+        "decoder": "greedy",
+        "width": 1,
+        "cer": 0.038999506335362845,
+        "wer": 0.16044061302681992,
+        "exact": 0.73,
+        "milliseconds": 0.045980100000008406
+      },
+      {
+        "split": "test",
+        "decoder": "beam",
+        "width": 1,
+        "cer": 0.038834951456310676,
+        "wer": 0.15948275862068967,
+        "exact": 0.732,
+        "milliseconds": 0.2866103999999723
+      },
+      {
+        "split": "test",
+        "decoder": "beam",
+        "width": 5,
+        "cer": 0.03850584169820635,
+        "wer": 0.15900383141762453,
+        "exact": 0.732,
+        "milliseconds": 0.6211390000000279
+      },
+      {
+        "split": "test",
+        "decoder": "beam",
+        "width": 10,
+        "cer": 0.03842356425868027,
+        "wer": 0.1585249042145594,
+        "exact": 0.733,
+        "milliseconds": 1.0051670999999942
+      },
+      {
+        "split": "test",
+        "decoder": "beam",
+        "width": 25,
+        "cer": 0.03842356425868027,
+        "wer": 0.1585249042145594,
+        "exact": 0.733,
+        "milliseconds": 2.0850619999999935
+      },
+      {
+        "split": "test",
+        "decoder": "beam_lm",
+        "width": 10,
+        "cer": 0.034474247161428336,
+        "wer": 0.1446360153256705,
+        "exact": 0.755,
+        "milliseconds": 1.4566174000000274
+      },
+      {
+        "split": "new_fonts",
+        "decoder": "greedy",
+        "width": 1,
+        "cer": 0.04276288995682984,
+        "wer": 0.1875602700096432,
+        "exact": 0.682,
+        "milliseconds": 0.03329980000000887
+      },
+      {
+        "split": "new_fonts",
+        "decoder": "beam",
+        "width": 1,
+        "cer": 0.04268143683310255,
+        "wer": 0.1870781099324976,
+        "exact": 0.683,
+        "milliseconds": 0.29179659999999785
+      },
+      {
+        "split": "new_fonts",
+        "decoder": "beam",
+        "width": 5,
+        "cer": 0.042274171214466076,
+        "wer": 0.18466730954676952,
+        "exact": 0.686,
+        "milliseconds": 0.6341180000000577
+      },
+      {
+        "split": "new_fonts",
+        "decoder": "beam",
+        "width": 10,
+        "cer": 0.042274171214466076,
+        "wer": 0.18466730954676952,
+        "exact": 0.686,
+        "milliseconds": 1.0164341999999351
+      },
+      {
+        "split": "new_fonts",
+        "decoder": "beam",
+        "width": 25,
+        "cer": 0.042274171214466076,
+        "wer": 0.18466730954676952,
+        "exact": 0.686,
+        "milliseconds": 2.112133100000051
+      },
+      {
+        "split": "new_fonts",
+        "decoder": "beam_lm",
+        "width": 10,
+        "cer": 0.03942331188401075,
+        "wer": 0.1726133076181292,
+        "exact": 0.692,
+        "milliseconds": 1.47345949999999
+      }
+    ]
+  }
+}

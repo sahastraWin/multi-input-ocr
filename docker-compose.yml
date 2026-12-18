@@ -1,0 +1,20 @@
+services:
+  api:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - data:/app/var
+    # Localhost only: the API has no login.
+    ports: ["127.0.0.1:8060:8060"]
+
+  web:
+    build: web
+    ports: ["127.0.0.1:3060:3060"]
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  data:

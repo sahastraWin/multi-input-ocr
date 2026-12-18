@@ -1,0 +1,5 @@
+# Still no metadata, but also learns quality and language.
+name: Image only + tasks
+fusion: none
+loss: fixed
+epochs: 12

@@ -1,0 +1,4 @@
+name: FiLM
+fusion: film
+loss: fixed
+epochs: 12

@@ -1,0 +1,4 @@
+name: FiLM + uncertainty
+fusion: film
+loss: uncertainty
+epochs: 12

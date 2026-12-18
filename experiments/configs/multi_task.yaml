@@ -1,0 +1,4 @@
+name: Attention + uncertainty
+fusion: cross_attention
+loss: uncertainty
+epochs: 12

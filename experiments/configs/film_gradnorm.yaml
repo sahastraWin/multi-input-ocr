@@ -1,0 +1,4 @@
+name: FiLM + GradNorm
+fusion: film
+loss: gradnorm
+epochs: 12

@@ -1,0 +1,4 @@
+name: Cross-attention
+fusion: cross_attention
+loss: fixed
+epochs: 12

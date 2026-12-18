@@ -1,0 +1,199 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Chivo", system-ui, sans-serif;
+  --font-print: "Chivo Mono", ui-monospace, monospace;
+  --font-heading: "Chivo", system-ui, sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/*
+ * A line of text on its way through a postal sorting machine. The machine prints what it has read
+ * as fluorescent bars under the address. At night the same letter lies under ultraviolet light.
+ *   manila    the envelope that everything lies on
+ *   label     the white sticker with the address
+ *   phosphor  the bars: what the machine reads
+ *   airmail   the second colour: where attention goes, what is compared
+ *   smudge    a wrong character
+ */
+:root {
+  --manila: #e5d2a8;
+  --label: #fffdf8;
+  --ink: #1d2233;
+  --faded: #5f5641;
+  --phosphor: #e8391d;
+  --airmail: #1f52a8;
+  --smudge: #ffd9d1;
+  --blank: #d9cfb8;
+
+  --background: var(--manila);
+  --foreground: var(--ink);
+  --card: var(--label);
+  --card-foreground: var(--ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: #ffffff;
+  --secondary: #d8c290;
+  --secondary-foreground: var(--ink);
+  --muted: #efe5cc;
+  --muted-foreground: var(--faded);
+  --accent: #dcc898;
+  --accent-foreground: var(--ink);
+  --destructive: #ad1f0a;
+  --border: #1d223326;
+  --input: #1d223366;
+  --ring: #1f52a8;
+  --radius: 0.375rem;
+}
+
+.dark {
+  --manila: #14131f;
+  --label: #1e1d2d;
+  --ink: #e9e7f4;
+  --faded: #a29fbb;
+  --phosphor: #ff6a48;
+  --airmail: #7fb0ff;
+  --smudge: #5e2a2c;
+  --blank: #3a3853;
+
+  --popover: #27263a;
+  --primary: var(--ink);
+  --primary-foreground: #14131f;
+  --secondary: #2c2b42;
+  --muted: #29283c;
+  --accent: #302f48;
+  --destructive: #ff8f78;
+  --border: #e9e7f41f;
+  --input: #e9e7f455;
+  --ring: #7fb0ff;
+}
+
+@theme inline {
+  --color-phosphor: var(--phosphor);
+  --color-airmail: var(--airmail);
+  --color-smudge: var(--smudge);
+  --color-blank: var(--blank);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    scrollbar-width: thin;
+    scrollbar-color: var(--input) transparent;
+  }
+  html {
+    @apply font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-background text-foreground text-sm;
+  }
+  table,
+  .figures {
+    font-variant-numeric: tabular-nums;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@utility field {
+  height: 2.5rem;
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--input);
+  background: var(--popover);
+  padding-inline: 0.75rem;
+  outline: none;
+  &:focus-visible {
+    border-color: var(--ring);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 40%, transparent);
+  }
+  &[aria-invalid="true"] {
+    border-color: var(--destructive);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@utility slider {
+  appearance: none;
+  height: 2rem;
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+  &::-webkit-slider-runnable-track {
+    height: 3px;
+    border-radius: 2px;
+    background: var(--input);
+  }
+  &::-moz-range-track {
+    height: 3px;
+    border-radius: 2px;
+    background: var(--input);
+  }
+  &::-webkit-slider-thumb {
+    appearance: none;
+    margin-top: -8px;
+    height: 19px;
+    width: 9px;
+    border-radius: 2px;
+    background: var(--ink);
+  }
+  &::-moz-range-thumb {
+    height: 19px;
+    width: 9px;
+    border: 0;
+    border-radius: 2px;
+    background: var(--ink);
+  }
+  &:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 55%, transparent);
+  }
+  &:focus-visible::-moz-range-thumb {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 55%, transparent);
+  }
+}
